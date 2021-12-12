@@ -1,0 +1,6 @@
+سینمای[سینمای](http://cinemania.allblog.ir/post/1)
+[Cinema](http://sinemania.125mb.com/filim/)
+[Cinemania](http://sinemania.125mb.com/cinemania/)
+[Cinema of Iran](http://sinemania.125mb.com/cinema-of-iran/)
+[Cinema by country‎](http://sinemania.125mb.com/cinema-by-country/) 
+[My Websites](http://websites.web1337.net/websites/)
